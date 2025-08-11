@@ -1,0 +1,23 @@
+/* Diese Klasse fügen wir der <Card> hinzu, damit sie der Bezugspunkt für die Positionierung wird. */
+.position-relative {
+  position: relative;
+}
+
+/* Das ist die neue Klasse für unseren Favoriten-Button */
+.favorite-btn {
+  /* --- Teil 1: Als Kreis formatieren --- */
+  width: 40px;          /* Feste Breite */
+  height: 40px;         /* Feste Höhe (gleich der Breite für einen Kreis) */
+  border-radius: 50%;   /* Das macht die Ecken komplett rund -> ein Kreis! */
+  padding: 0;           /* Entfernt inneren Abstand, damit das Herz mittig ist */
+  display: flex;        /* Aktiviert Flexbox für einfaches Zentrieren */
+  align-items: center;  /* Zentriert das Herz vertikal */
+  justify-content: center; /* Zentriert das Herz horizontal */
+  font-size: 1.2rem;    /* Macht das Herz-Emoji etwas größer */
+  
+  /* --- Teil 2: Oben rechts positionieren --- */
+  position: absolute;   /* Löst den Button aus dem normalen Layoutfluss */
+  top: 10px;            /* 10px Abstand vom oberen Rand der Card */
+  right: 10px;          /* 10px Abstand vom rechten Rand der Card */
+  z-index: 10;          /* Stellt sicher, dass der Button über dem Bild liegt */
+}
